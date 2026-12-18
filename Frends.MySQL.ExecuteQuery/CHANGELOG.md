@@ -1,6 +1,17 @@
 # Changelog
 
-## [2.0.0] - 2026-11-11
+## [2.1.0] - 2026-12-18
+### Important
+
+- This package adds migration file (migration.json) for automatic migration. At the time of writing, this Frends feature is not available and will be added in a future Frends release.
+### Changed
+
+- Added migration from `QueryInput` to `Input` and from `QueryInput.ConnectionString` to `Connection.ConnectionString`.
+
+## [2.0.0] - 2026-11-11 (UNLISTED, use 2.1.0)
+> This version has been unlisted from the official NuGet feed and is no longer available for new installations or upgrades.
+> Please use 2.1.0 instead. Existing 2.0.0 installations can remain as they are.
+
 ### Changed
 - **[Breaking Change]** Moved `ConnectionString` from `Input` to a new `Connection` parameter. The task now takes `Input`, `Connection` and `Options` parameters.
 - **[Breaking Change]** Renamed the `QueryInput` parameter to `Input`.
