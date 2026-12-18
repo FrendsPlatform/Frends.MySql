@@ -1,0 +1,28 @@
+[
+  {
+    "Task": "Frends.MySQL.ExecuteQuery",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Move query fields from QueryInput to Input and move the connection string to the Connection tab.",
+        "Migration": [
+          {
+            "Type": "Copy",
+            "Source": "QueryInput.CommandText",
+            "Target": "Input.CommandText"
+          },
+          {
+            "Type": "Copy",
+            "Source": "QueryInput.Parameters",
+            "Target": "Input.Parameters"
+          },
+          {
+            "Type": "Copy",
+            "Source": "QueryInput.ConnectionString",
+            "Target": "Connection.ConnectionString"
+          }
+        ]
+      }
+    ]
+  }
+]
