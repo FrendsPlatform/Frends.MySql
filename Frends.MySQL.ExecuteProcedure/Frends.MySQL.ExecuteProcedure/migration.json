@@ -1,0 +1,18 @@
+[
+  {
+    "Task": "Frends.MySQL.ExecuteProcedure",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Move the connection string from Input to the Connection tab.",
+        "Migration": [
+          {
+            "Type": "Copy",
+            "Source": "Input.ConnectionString",
+            "Target": "Connection.ConnectionString"
+          }
+        ]
+      }
+    ]
+  }
+]
